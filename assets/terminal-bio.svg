@@ -1,0 +1,83 @@
+<svg width="100%" viewBox="0 0 1200 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Interactive Engineering Terminal">
+  <defs>
+    <linearGradient id="termBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#090d14"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace; }
+      @keyframes blink {
+        0%, 49% { opacity: 1; }
+        50%, 100% { opacity: 0; }
+      }
+      @keyframes fadeLine {
+        0%, 10% { opacity: 0.45; }
+        50%, 100% { opacity: 1; }
+      }
+      .cursor { animation: blink 1s step-end infinite; }
+      .live-pulse { animation: fadeLine 3s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Terminal Window Frame -->
+  <rect x="2" y="2" width="1196" height="306" rx="14" fill="url(#termBg)" stroke="#1e293b" stroke-width="1.5"/>
+
+  <!-- Title Bar -->
+  <path d="M 2 16 Q 2 2 16 2 L 1184 2 Q 1198 2 1198 16 L 1198 42 L 2 42 Z" fill="#161b22"/>
+  <line x1="2" y1="42" x2="1198" y2="42" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Traffic Lights -->
+  <circle cx="28" cy="22" r="6" fill="#ff5f56"/>
+  <circle cx="48" cy="22" r="6" fill="#ffbd2e"/>
+  <circle cx="68" cy="22" r="6" fill="#27c93f"/>
+
+  <text x="600" y="26" text-anchor="middle" fill="#64748b" font-size="12" class="mono">rexaaa01@prod-cluster: ~/engineering-profile (zsh)</text>
+
+  <!-- Terminal Content -->
+  <text x="32" y="78" font-size="14" class="mono">
+    <tspan fill="#34d399" font-weight="700">rexaaa01</tspan><tspan fill="#64748b">@</tspan><tspan fill="#38bdf8" font-weight="700">architecture</tspan>
+    <tspan fill="#64748b"> ~ </tspan><tspan fill="#f59e0b">main</tspan>
+    <tspan fill="#94a3b8"> $ </tspan><tspan fill="#f8fafc">cat ./engineering_manifesto.json</tspan>
+  </text>
+
+  <text x="32" y="108" fill="#64748b" font-size="13.5" class="mono">{</text>
+
+  <text x="54" y="134" font-size="13.5" class="mono">
+    <tspan fill="#7dd3fc">"role"</tspan><tspan fill="#64748b">: </tspan>
+    <tspan fill="#a7f3d0">"Senior Full-Stack &amp; Cloud Systems Engineer"</tspan><tspan fill="#64748b">,</tspan>
+  </text>
+
+  <text x="54" y="160" font-size="13.5" class="mono">
+    <tspan fill="#7dd3fc">"core_strengths"</tspan><tspan fill="#64748b">: [</tspan>
+    <tspan fill="#fde68a">"End-to-End Architecture"</tspan><tspan fill="#64748b">, </tspan>
+    <tspan fill="#fde68a">"High-Throughput APIs"</tspan><tspan fill="#64748b">, </tspan>
+    <tspan fill="#fde68a">"Clean UI &amp; DX"</tspan><tspan fill="#64748b">],</tspan>
+  </text>
+
+  <text x="54" y="186" font-size="13.5" class="mono">
+    <tspan fill="#7dd3fc">"production_stack"</tspan><tspan fill="#64748b">: </tspan>
+    <tspan fill="#a7f3d0">"TypeScript · Next.js · Go · Rust · Python · Docker · Kubernetes"</tspan><tspan fill="#64748b">,</tspan>
+  </text>
+
+  <text x="54" y="212" font-size="13.5" class="mono">
+    <tspan fill="#7dd3fc">"principles"</tspan><tspan fill="#64748b">: [</tspan>
+    <tspan fill="#c4b5fd">"Boring tech that scales"</tspan><tspan fill="#64748b">, </tspan>
+    <tspan fill="#c4b5fd">"Observability first"</tspan><tspan fill="#64748b">, </tspan>
+    <tspan fill="#c4b5fd">"Zero-downtime mindset"</tspan><tspan fill="#64748b">],</tspan>
+  </text>
+
+  <text x="54" y="238" font-size="13.5" class="mono">
+    <tspan fill="#7dd3fc">"open_to"</tspan><tspan fill="#64748b">: </tspan>
+    <tspan fill="#34d399" class="live-pulse">"Open Source · System Design Discussions · High-Impact Engineering"</tspan>
+  </text>
+
+  <text x="32" y="264" fill="#64748b" font-size="13.5" class="mono">}</text>
+
+  <!-- Active Prompt Line -->
+  <text x="32" y="292" font-size="14" class="mono">
+    <tspan fill="#34d399" font-weight="700">rexaaa01</tspan><tspan fill="#64748b">@</tspan><tspan fill="#38bdf8" font-weight="700">architecture</tspan>
+    <tspan fill="#64748b"> ~ </tspan><tspan fill="#f59e0b">main</tspan>
+    <tspan fill="#94a3b8"> $ </tspan><tspan fill="#94a3b8">_</tspan>
+  </text>
+  <rect x="280" y="278" width="9" height="17" rx="1.5" fill="#34d399" class="cursor"/>
+</svg>

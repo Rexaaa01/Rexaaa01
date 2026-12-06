@@ -1,11 +1,416 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Rexaaa01 — Senior Full-Stack &amp; Cloud Systems Engineer</title>
+  <style>
+    :root {
+      --bg: #070b12;
+      --surface: #0d1117;
+      --surface-elevated: #111827;
+      --border: #1e293b;
+      --text: #e2e8f0;
+      --muted: #94a3b8;
+      --dim: #64748b;
+      --cyan: #38bdf8;
+      --emerald: #34d399;
+      --indigo: #818cf8;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background:
+        radial-gradient(circle at 15% 10%, rgba(56, 189, 248, 0.08), transparent 35%),
+        radial-gradient(circle at 85% 80%, rgba(52, 211, 153, 0.07), transparent 35%),
+        var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      min-height: 100vh;
+      padding: 32px 16px 64px;
+    }
+
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+    }
+
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      padding: 12px 18px;
+      margin-bottom: 20px;
+      background: rgba(13, 17, 23, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      backdrop-filter: blur(8px);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+
+    .topbar-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--emerald);
+      font-weight: 600;
+    }
+
+    .pulse {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--emerald);
+      box-shadow: 0 0 10px var(--emerald);
+      animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.8); }
+    }
+
+    .github-frame {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px;
+      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    }
+
+    .svg-block {
+      width: 100%;
+      display: block;
+      border-radius: 12px;
+    }
+
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 10px;
+      margin: 22px 0;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px 14px;
+      border-radius: 8px;
+      background: var(--surface-elevated);
+      border: 1px solid var(--border);
+      color: var(--text);
+      text-decoration: none;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 12px;
+      font-weight: 600;
+      transition: border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .pill:hover {
+      border-color: var(--cyan);
+      transform: translateY(-1px);
+    }
+
+    .pill .tag {
+      color: var(--cyan);
+    }
+
+    .bio-quote {
+      border-left: 3px solid var(--cyan);
+      background: rgba(17, 24, 39, 0.55);
+      padding: 14px 18px;
+      border-radius: 0 10px 10px 0;
+      color: var(--muted);
+      margin-bottom: 24px;
+      font-size: 14.5px;
+    }
+
+    .bio-quote strong {
+      color: var(--text);
+    }
+
+    .section-title {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 30px 0 14px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--text);
+    }
+
+    .section-title code {
+      color: var(--cyan);
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 14px;
+    }
+
+    .stack-table {
+      width: 100%;
+      border-collapse: collapse;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+    }
+
+    .stack-table tr {
+      border-bottom: 1px solid var(--border);
+    }
+
+    .stack-table tr:last-child {
+      border-bottom: none;
+    }
+
+    .stack-table td {
+      padding: 12px 16px;
+      vertical-align: middle;
+      background: rgba(17, 24, 39, 0.4);
+    }
+
+    .stack-table td:first-child {
+      width: 200px;
+      font-weight: 600;
+      font-size: 13.5px;
+      color: var(--text);
+      background: rgba(17, 24, 39, 0.75);
+      border-right: 1px solid var(--border);
+    }
+
+    .badge-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .badge {
+      padding: 4px 10px;
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11.5px;
+      background: #111827;
+      border: 1px solid var(--border);
+      color: #cbd5e1;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 14px;
+    }
+
+    .project-card {
+      padding: 18px;
+      border-radius: 12px;
+      background: rgba(17, 24, 39, 0.55);
+      border: 1px solid var(--border);
+      transition: border-color 0.2s ease, transform 0.15s ease;
+    }
+
+    .project-card:hover {
+      border-color: rgba(56, 189, 248, 0.6);
+      transform: translateY(-2px);
+    }
+
+    .project-card h4 {
+      font-size: 15px;
+      margin-bottom: 8px;
+      color: var(--text);
+    }
+
+    .project-card p {
+      font-size: 13.5px;
+      color: var(--muted);
+      margin-bottom: 12px;
+    }
+
+    .project-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 11px;
+      color: var(--cyan);
+    }
+
+    .project-tags span {
+      padding: 2px 8px;
+      border-radius: 5px;
+      background: rgba(56, 189, 248, 0.08);
+      border: 1px solid rgba(56, 189, 248, 0.2);
+    }
+
+    .deploy-note {
+      margin-top: 24px;
+      padding: 14px 18px;
+      border-radius: 10px;
+      background: rgba(52, 211, 153, 0.06);
+      border: 1px solid rgba(52, 211, 153, 0.25);
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .deploy-note strong {
+      color: var(--emerald);
+    }
+
+    .deploy-note code {
+      color: var(--text);
+      background: rgba(15, 23, 42, 0.9);
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    @media (max-width: 640px) {
+      .github-frame {
+        padding: 16px;
+      }
+      .stack-table td:first-child {
+        width: 120px;
+      }
+    }
+  </style>
 </head>
 <body>
-    
+  <div class="container">
+    <div class="topbar">
+      <div class="topbar-status">
+        <span class="pulse"></span>
+        <span>LOCAL PREVIEW · GITHUB PROFILE README</span>
+      </div>
+      <div>Rexaaa01 / README.md</div>
+    </div>
+
+    <main class="github-frame">
+      <img class="svg-block" src="./assets/hero-banner.svg" alt="Rexaaa01 Hero Banner" />
+
+      <div class="actions">
+        <a class="pill" href="mailto:saddamsaja12@gmail.com"><span class="tag">@</span> Email Me</a>
+        <a class="pill" href="https://github.com/Rexaaa01" target="_blank" rel="noreferrer"><span class="tag">&gt;_</span> GitHub @Rexaaa01</a>
+        <a class="pill" href="https://linkedin.com/in/Rexaaa01" target="_blank" rel="noreferrer"><span class="tag">in</span> LinkedIn</a>
+        <a class="pill" href="https://github.com/Rexaaa01?tab=repositories" target="_blank" rel="noreferrer"><span class="tag">{}</span> Repositories</a>
+      </div>
+
+      <div class="bio-quote">
+        <strong>Architecting production-grade web platforms, distributed backends, and cloud-native infrastructure.</strong><br />
+        Focused on system reliability, clean domain boundaries, sub-second performance, and developer experience.
+      </div>
+
+      <img class="svg-block" src="./assets/terminal-bio.svg" alt="Terminal Manifesto" />
+
+      <h3 class="section-title"><code>01.</code> Engineering Pillars</h3>
+      <img class="svg-block" src="./assets/architecture-pillars.svg" alt="Engineering Pillars" />
+
+      <h3 class="section-title"><code>02.</code> Production Tech Stack</h3>
+      <table class="stack-table">
+        <tr>
+          <td>Frontend &amp; Design</td>
+          <td>
+            <div class="badge-list">
+              <span class="badge">TypeScript</span>
+              <span class="badge">JavaScript</span>
+              <span class="badge">React</span>
+              <span class="badge">Next.js</span>
+              <span class="badge">Tailwind CSS</span>
+              <span class="badge">Figma</span>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>Backend &amp; Runtimes</td>
+          <td>
+            <div class="badge-list">
+              <span class="badge">Node.js</span>
+              <span class="badge">Express</span>
+              <span class="badge">NestJS</span>
+              <span class="badge">Go</span>
+              <span class="badge">Rust</span>
+              <span class="badge">Python</span>
+              <span class="badge">FastAPI</span>
+              <span class="badge">Django</span>
+              <span class="badge">PHP</span>
+              <span class="badge">Laravel</span>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>Data &amp; Caching</td>
+          <td>
+            <div class="badge-list">
+              <span class="badge">PostgreSQL</span>
+              <span class="badge">MySQL</span>
+              <span class="badge">Redis</span>
+              <span class="badge">MongoDB</span>
+            </div>
+          </td>
+        </tr>
+        <tr>
+          <td>Cloud, Infra &amp; CI/CD</td>
+          <td>
+            <div class="badge-list">
+              <span class="badge">Docker</span>
+              <span class="badge">Kubernetes</span>
+              <span class="badge">GitHub Actions</span>
+              <span class="badge">Linux</span>
+            </div>
+          </td>
+        </tr>
+      </table>
+
+      <h3 class="section-title"><code>03.</code> Featured Systems &amp; Architecture</h3>
+      <div class="projects-grid">
+        <article class="project-card">
+          <h4>⚡ Distributed API Gateway &amp; Rate Limiter</h4>
+          <p>High-concurrency reverse proxy with token-bucket rate limiting, Redis cluster state, and OpenTelemetry tracing.</p>
+          <div class="project-tags">
+            <span>Go</span><span>Redis</span><span>Docker</span><span>gRPC</span>
+          </div>
+        </article>
+        <article class="project-card">
+          <h4>🧩 Full-Stack SaaS Starter &amp; Multi-Tenant Core</h4>
+          <p>Production-ready multi-tenant platform with RBAC, background job queues, webhook delivery, and edge-cached UI.</p>
+          <div class="project-tags">
+            <span>Next.js</span><span>TypeScript</span><span>NestJS</span><span>PostgreSQL</span>
+          </div>
+        </article>
+        <article class="project-card">
+          <h4>🐍 Async Telemetry &amp; Data Pipeline</h4>
+          <p>Event ingestion worker pool handling structured logs, batch indexing, and automated anomaly alerts.</p>
+          <div class="project-tags">
+            <span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Kubernetes</span>
+          </div>
+        </article>
+        <article class="project-card">
+          <h4>🦀 High-Speed CLI &amp; DevOps Automation</h4>
+          <p>Zero-dependency deployment &amp; environment validator built for fast CI pipelines and reproducible releases.</p>
+          <div class="project-tags">
+            <span>Rust</span><span>Linux</span><span>GitHub Actions</span>
+          </div>
+        </article>
+      </div>
+
+      <div style="margin-top: 28px;">
+        <img class="svg-block" src="./assets/footer-wave.svg" alt="Footer Wave" />
+      </div>
+
+      <div class="deploy-note">
+        <strong>GitHub Profile Activation Note:</strong> Rename repository <code>Rexaaa01/rexaa</code> on GitHub to <code>Rexaaa01/Rexaaa01</code> (exact match with your username) and push <code>README.md</code>, <code>assets/</code>, and <code>.github/</code> so this profile appears live on your GitHub homepage.
+      </div>
+    </main>
+  </div>
 </body>
 </html>

@@ -1,0 +1,69 @@
+<svg width="100%" viewBox="0 0 1200 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Engineering Architecture Pillars">
+  <defs>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+      @keyframes shimmer {
+        0%, 100% { stroke-opacity: 0.45; }
+        50% { stroke-opacity: 0.95; }
+      }
+      .card-accent { animation: shimmer 4s ease-in-out infinite; }
+    </style>
+  </defs>
+
+  <!-- Pillar 1: Frontend & Product UI -->
+  <rect x="2" y="4" width="380" height="212" rx="12" fill="#0d1117" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="20" y1="4" x2="120" y2="4" stroke="#38bdf8" stroke-width="2.5" class="card-accent"/>
+  <text x="26" y="38" fill="#38bdf8" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">01 // INTERFACE &amp; DX</text>
+  <text x="26" y="66" fill="#f8fafc" font-size="18" font-weight="700" class="sans">Frontend Architecture</text>
+  <text x="26" y="94" fill="#94a3b8" font-size="12.5" class="sans">Design systems, SSR/RSC pipelines,</text>
+  <text x="26" y="113" fill="#94a3b8" font-size="12.5" class="sans">accessible UIs &amp; sub-100ms interactions.</text>
+  <rect x="26" y="138" width="96" height="24" rx="6" fill="#111827" stroke="#1e293b"/>
+  <text x="74" y="154" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">TypeScript</text>
+  <rect x="130" y="138" width="84" height="24" rx="6" fill="#111827" stroke="#1e293b"/>
+  <text x="172" y="154" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">Next.js</text>
+  <rect x="222" y="138" width="76" height="24" rx="6" fill="#111827" stroke="#1e293b"/>
+  <text x="260" y="154" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">React</text>
+  <rect x="26" y="170" width="110" height="24" rx="6" fill="#111827" stroke="#1e293b"/>
+  <text x="81" y="186" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">Tailwind CSS</text>
+  <rect x="144" y="170" width="72" height="24" rx="6" fill="#111827" stroke="#1e293b"/>
+  <text x="180" y="186" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">Figma</text>
+
+  <!-- Pillar 2: Backend & Data Systems -->
+  <rect x="410" y="4" width="380" height="212" rx="12" fill="#0d1117" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="428" y1="4" x2="528" y2="4" stroke="#34d399" stroke-width="2.5" class="card-accent"/>
+  <text x="434" y="38" fill="#34d399" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">02 // CORE &amp; DATA</text>
+  <text x="434" y="66" fill="#f8fafc" font-size="18" font-weight="700" class="sans">Backend &amp; Distributed APIs</text>
+  <text x="434" y="94" fill="#94a3b8" font-size="12.5" class="sans">Event-driven services, query tuning,</text>
+  <text x="434" y="113" fill="#94a3b8" font-size="12.5" class="sans">caching strategies &amp; strict contracts.</text>
+  <rect x="434" y="138" width="72" height="24" rx="6" fill="#111827" stroke="#1e293b"/>
+  <text x="470" y="154" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">Go / Rust</text>
+  <rect x="514" y="138" width="90" height="24" rx="6" fill="#111827" stroke="#1e293b"/>
+  <text x="559" y="154" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">Node / Nest</text>
+  <rect x="612" y="138" width="102" height="24" rx="6" fill="#111827" stroke="#1e293b"/>
+  <text x="663" y="154" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">Python / API</text>
+  <rect x="434" y="170" width="92" height="24" rx="6" fill="#111827" stroke="#1e293b"/>
+  <text x="480" y="186" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">PostgreSQL</text>
+  <rect x="534" y="170" width="66" height="24" rx="6" fill="#111827" stroke="#1e293b"/>
+  <text x="567" y="186" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">Redis</text>
+  <rect x="608" y="170" width="76" height="24" rx="6" fill="#111827" stroke="#1e293b"/>
+  <text x="646" y="186" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">Laravel</text>
+
+  <!-- Pillar 3: Cloud & Platform -->
+  <rect x="818" y="4" width="380" height="212" rx="12" fill="#0d1117" stroke="#1e293b" stroke-width="1.4"/>
+  <line x1="836" y1="4" x2="936" y2="4" stroke="#818cf8" stroke-width="2.5" class="card-accent"/>
+  <text x="842" y="38" fill="#818cf8" font-size="11" font-weight="700" letter-spacing="1.2" class="mono">03 // CLOUD &amp; RELIABILITY</text>
+  <text x="842" y="66" fill="#f8fafc" font-size="18" font-weight="700" class="sans">DevOps &amp; Infrastructure</text>
+  <text x="842" y="94" fill="#94a3b8" font-size="12.5" class="sans">Immutable containers, automated CI/CD,</text>
+  <text x="842" y="113" fill="#94a3b8" font-size="12.5" class="sans">zero-downtime deploys &amp; telemetry.</text>
+  <rect x="842" y="138" width="76" height="24" rx="6" fill="#111827" stroke="#1e293b"/>
+  <text x="880" y="154" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">Docker</text>
+  <rect x="926" y="138" width="96" height="24" rx="6" fill="#111827" stroke="#1e293b"/>
+  <text x="974" y="154" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">Kubernetes</text>
+  <rect x="1030" y="138" width="66" height="24" rx="6" fill="#111827" stroke="#1e293b"/>
+  <text x="1063" y="154" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">Linux</text>
+  <rect x="842" y="170" width="114" height="24" rx="6" fill="#111827" stroke="#1e293b"/>
+  <text x="899" y="186" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">GitHub Actions</text>
+  <rect x="964" y="170" width="84" height="24" rx="6" fill="#111827" stroke="#1e293b"/>
+  <text x="1006" y="186" text-anchor="middle" fill="#cbd5e1" font-size="11" class="mono">MongoDB</text>
+</svg>

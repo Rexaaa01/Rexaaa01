@@ -1,2 +1,0 @@
-
-# Kontok Gede

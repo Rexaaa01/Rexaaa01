@@ -1,0 +1,41 @@
+<svg width="100%" viewBox="0 0 1200 110" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Animated engineering wave footer">
+  <defs>
+    <linearGradient id="waveGrad1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#38bdf8" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#34d399" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="waveGrad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34d399" stop-opacity="0.2"/>
+      <stop offset="50%" stop-color="#818cf8" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.2"/>
+    </linearGradient>
+    <style>
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; }
+      @keyframes drift1 {
+        0% { transform: translateX(0px); }
+        50% { transform: translateX(-60px); }
+        100% { transform: translateX(0px); }
+      }
+      @keyframes drift2 {
+        0% { transform: translateX(-50px); }
+        50% { transform: translateX(10px); }
+        100% { transform: translateX(-50px); }
+      }
+      .w1 { animation: drift1 9s ease-in-out infinite; }
+      .w2 { animation: drift2 12s ease-in-out infinite; }
+    </style>
+    <clipPath id="footClip">
+      <rect width="1200" height="110" rx="12"/>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#footClip)">
+    <rect width="1200" height="110" fill="#0d1117"/>
+    <path class="w2" d="M -100 55 Q 150 20 400 55 T 900 55 T 1400 55 L 1400 120 L -100 120 Z" fill="url(#waveGrad2)"/>
+    <path class="w1" d="M -100 68 Q 180 35 460 68 T 1020 68 T 1580 68 L 1580 120 L -100 120 Z" fill="url(#waveGrad1)"/>
+    <text x="600" y="92" text-anchor="middle" fill="#cbd5e1" font-size="12" letter-spacing="1.2" class="mono">
+      ENGINEERED WITH PRECISION · REXAAA01
+    </text>
+  </g>
+</svg>
